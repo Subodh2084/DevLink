@@ -1,0 +1,3 @@
+const ERROR_TRACE_ENABLED = true;
+
+export { ERROR_TRACE_ENABLED };
